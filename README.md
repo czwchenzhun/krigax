@@ -184,28 +184,3 @@ The `src/` layout ensures that `tests/`, notebooks, and experimental scripts are
 never included in the wheel.
 
 ---
-
-## Citation
-
-If used in academic research, please cite both this work and the software from
-which the interpolation kernel is derived:
-
-> Chen, Z., Long, X., & Ruan, Q. Differentiable anisotropic variogram fitting
-> and kriging from non-negative spectra. Manuscript; data and reproduction
-> materials: <https://github.com/czwchenzhun/anispec>.
->
-> Chen, Z., & Zhong, B. (2022). TFInterpy: A high-performance spatial
-> interpolation Python package. *SoftwareX*, 20, 101229.
-> doi:10.1016/j.softx.2022.101229
-
-Academic sources for the spectral density parameterization:
-
-> Wilson, A. G., & Adams, R. P. (2013). Gaussian process kernels for
-> pattern discovery and extrapolation. *ICML*.
->
-> Shapiro, A., & Botha, J. D. (1991). Variogram fitting with a general
-> class of conditionally nonnegative definite functions.
-> *Computational Statistics & Data Analysis*, 11(1), 87–96.
->
-> Huang, C., Hsing, T., & Cressie, N. (2011). Nonparametric estimation of
-> the variogram and its spectrum. *Biometrika*, 98(4), 775–789.
