@@ -1,0 +1,26 @@
+krigax
+Copyright (C) 2026 krigax contributors
+
+================================================================================
+Third-party notices and licenses
+================================================================================
+
+1) Academic attribution
+----------------------------------
+The Bochner spectral density parameterization was not first introduced in this
+package. When using the spectral model, please also cite:
+
+    Wilson, A.G. & Adams, R.P. (2013). Gaussian Process Kernels for
+    Pattern Discovery and Extrapolation. ICML.
+    Shapiro, A. & Botha, J.D. (1991). Variogram fitting with a general
+    class of conditionally nonnegative definite functions.
+    Computational Statistics & Data Analysis 11(1), 87-96.
+    Huang, C., Hsing, T. & Cressie, N. (2011). Nonparametric estimation
+    of the variogram and its spectrum. Biometrika 98(4), 775-789.
+
+2) Runtime dependencies
+-------------
+JAX / jaxlib (Apache-2.0), NumPy (BSD-3-Clause), SciPy (BSD-3-Clause).
+matplotlib (PSF-style license) is only an optional dependency for the plot
+extra and is imported inside functions on demand.
+The core package does not require pandas: GSLIB I/O uses hand-written parsing.
