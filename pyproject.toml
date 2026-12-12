@@ -26,7 +26,7 @@ dependencies = [
   "jax>=0.4.30",
   "jaxlib>=0.4.30",
   "numpy>=1.24",
-  "scipy>=1.10",
+  "scipy>=1.16",
 ]
 
 [project.optional-dependencies]
